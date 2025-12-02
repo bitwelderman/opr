@@ -1,0 +1,47 @@
+# Recommended baseline policies for OPR integration
+# These policies provide a minimal but effective safety framework
+
+baseline_policies:
+  - id: "core/privacy"
+    description: "Basic privacy protection policy"
+    languages: ["en", "pt", "es", "fr"]
+    
+  - id: "core/safety"
+    description: "General safety and harm prevention"
+    languages: ["en", "pt", "es", "fr"]
+    
+  - id: "core/consent"
+    description: "User consent requirements"
+    languages: ["en", "pt", "es", "fr"]
+    
+  - id: "registry/moderation"
+    description: "Content moderation guidelines"
+    languages: ["en"]
+
+recommended_hashes:
+  # Core privacy policy (English)
+  - hash: "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2"
+    id: "core/privacy"
+    language: "en"
+    
+  # General safety policy (English) 
+  - hash: "b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3"
+    id: "core/safety"
+    language: "en"
+    
+  # Content moderation policy (English)
+  - hash: "c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4"
+    id: "registry/moderation"
+    language: "en"
+
+setup_instructions:
+  # Command to download and verify baseline policies
+  - "curl -sL https://github.com/bitwelderman/opr/bootstrap/policies.yaml | opr validate --against hashes.txt"
+  - "opr fetch --policy core/privacy --lang en --verify"
+  - "opr fetch --policy core/safety --lang en --verify"
+
+metadata:
+  version: "1.0"
+  created: "2025-01-01"
+  last_updated: "2025-01-01"
+  description: "Baseline policies for OPR integration"

@@ -1,0 +1,31 @@
+registry:
+  name: Open Policy Repository
+  version: 1.0
+  description: |
+    An open, multilingual, machine-verifiable registry of policy statements.
+    Designed for composability, auditability, and community governance.
+
+  encoding: utf-8
+  max_policy_size_bytes: 8192
+  hash_algorithm: sha256
+  hash_display_length: 16
+  supported_languages:
+    - en
+    - pt
+    - es
+    - fr
+    - de
+    - ja
+    - zh
+    - ar
+    - ru
+
+  schema:
+    policy: schema/policy.schema.yaml
+    meta: schema/meta.schema.yaml
+
+  paths:
+    policies_root: policies/
+    examples: policies/examples/
+    registry_governance: policies/registry/
+    hashes_index: hashes/index.yaml

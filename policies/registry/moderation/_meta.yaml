@@ -1,0 +1,20 @@
+id: registry/moderation
+status: stable
+maintainers:
+  - "@anonymous"
+enforcement:
+  - type: social
+    mechanism: "pull_request_review"
+provenance:
+  - method: human_only
+    authors:
+      - "@anonymous"
+translations:
+  - language: en
+    hash: b0ee30155bb89fa707a7efd8a2cd1cb825579aeeb69de00f26d2c23ea833acf5
+    reviewed_by:
+      - handle: "@moderator"
+        role: "Content review"
+        date: "2025-01-01"
+depends_on:
+  - registry/human_rights

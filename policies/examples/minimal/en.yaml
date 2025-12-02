@@ -1,0 +1,9 @@
+ai_generated: false
+authors:
+- '@anonymous'
+canonical_hash: 22e6022e74af8b1fb9d6b5a82ea49ca0f93a12e6798e990e9c3f728af1fe474c
+comment: Basic safety policy to prevent generation of harmful code
+language: en
+policy: 'The system shall not generate harmful code.
+
+  '
